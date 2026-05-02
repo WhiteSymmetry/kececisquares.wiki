@@ -4,7 +4,7 @@
 ## Keçeci Binomial Squares (Keçeci Binom Kareleri) <img src="https://github.com/WhiteSymmetry/kececisquares/blob/main/docs/logo.jpg" alt="Keçeci Binomial Squares (Keçeci Binom Kareleri)" align="right" height="140"/>
 
 [![PyPI version](https://badge.fury.io/py/kececisquares.svg)](https://badge.fury.io/py/kececisquares)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: AGPL-3.0 license](https://img.shields.io/badge/License-AGPL-yellow.svg)](https://opensource.org/license/agpl-3-0)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15411670.svg)](https://doi.org/10.5281/zenodo.15411670)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15425529.svg)](https://doi.org/10.5281/zenodo.15425529)
@@ -61,10 +61,10 @@
             </td>
         </tr>
         <tr>
-            <td style="text-align: center;">License: MIT</td>
+            <td style="text-align: center;">License: AGPL-3.0 license</td>
             <td style="text-align: center;">
-                <a href="https://opensource.org/licenses/MIT">
-                    <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License" height="18"/>
+                <a href="https://opensource.org/license/agpl-3-0">
+                    <img src="https://img.shields.io/badge/License-AGPL-yellow.svg" alt="License" height="18"/>
                 </a>
             </td>
         </tr>
@@ -284,7 +284,7 @@ else:
 
 ## License / Lisans
 
-This project is licensed under the MIT License. See the `LICENSE` file for details.
+This project is licensed under the AGPL3.0-or-later License. See the `LICENSE` file for details.
 
 ## Citation
 
@@ -342,3 +342,68 @@ Keçeci, Mehmet. "kececisquares". Zenodo, 01 May 2025. https://doi.org/10.5281/z
 Keçeci, Mehmet. "The Keçeci Binomial Square: A Reinterpretation of the Standard Binomial Expansion and Its Potential Applications", 15 Mayıs 2025. https://doi.org/10.5281/zenodo.15425529
 
 ```
+
+---
+
+# Pixi:
+
+[![Pixi](https://img.shields.io/badge/Pixi-Pixi-brightgreen.svg)](https://prefix.dev/channels/bilgi)
+
+pixi init kececisquares
+
+cd kececisquares
+
+pixi workspace channel add [https://prefix.dev/channels/bilgi](https://prefix.dev/channels/bilgi) --prepend
+
+✔ Added https://prefix.dev/channels/bilgi
+
+pixi add kececisquares
+
+✔ Added kececisquares >=...,<1
+
+pixi install
+
+pixi shell
+
+pixi run python -c "import kececisquares; print(kececisquares.__version__)"
+
+### Çıktı: 
+
+pixi remove kececisquares
+
+conda install -c https://prefix.dev/channels/bilgi kececisquares
+
+pixi run python -c "import kececisquares; print(kececisquares.__version__)"
+
+### Çıktı: 
+
+pixi run pip list | grep kececisquares
+
+### kececisquares  
+
+pixi run pip show kececisquares
+
+Name: kececisquares
+
+Version: 
+
+Summary: Keçeci Squares
+
+Home-page: https://github.com/WhiteSymmetry/kececisquares
+
+Author: Mehmet Keçeci
+
+Author-email: Mehmet Keçeci <...>
+
+License: GNU AFFERO GENERAL PUBLIC LICENSE
+
+Copyright (c) 2025-2026 Mehmet Keçeci
+
+----
+
+1. https://pypi.org/project/kececisquares/
+2. https://anaconda.org/bilgi/kececisquares
+3. https://prefix.dev/channels/bilgi/packages/kececisquares
+
+---
+
